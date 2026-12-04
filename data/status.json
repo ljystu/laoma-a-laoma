@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "last_check": "2026-12-04T15:55:32+08:00",
+ "last_check": "2026-12-05T04:49:55+08:00",
  "check_interval_hours": 6,
  "account": {
   "mid": 316568752,
   "name": null,
   "silence": null,
   "sign": null,
-  "follower": 2196419
+  "follower": 2196411
  },
  "last_upload": {
   "bvid": "BV1EZkezSEVs",

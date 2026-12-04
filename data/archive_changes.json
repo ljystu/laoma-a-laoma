@@ -44,5 +44,26 @@
   "banned_removed": [],
   "notes_added": [],
   "notes_removed": []
+ },
+ {
+  "at": "2026-12-04T20:49:58+00:00",
+  "old": "0c537031212fed026ef02cecec0476a0616076e1",
+  "new": "add7411a1f5f2088089f9e41cede70a50f2ad9d6",
+  "files": [],
+  "banned_added": [
+   {
+    "no": 1132,
+    "title": "【睡前消息1132】拆高尔夫球场 不如收它们的税",
+    "note": null
+   },
+   {
+    "no": 1134,
+    "title": "【睡前消息1134】零元面馆 珠海华发 都是2026年的中国",
+    "note": null
+   }
+  ],
+  "banned_removed": [],
+  "notes_added": [],
+  "notes_removed": []
  }
 ]

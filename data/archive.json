@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-04T07:55:38.538197+00:00",
+ "fetched_at": "2026-12-04T20:50:12.217427+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "0c537031212fed026ef02cecec0476a0616076e1",
-  "2026-11-22T17:05:42Z"
+  "add7411a1f5f2088089f9e41cede70a50f2ad9d6",
+  "2026-12-04T13:45:29Z"
  ],
  "episodes": [
   {
@@ -3449,6 +3449,102 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1131",
    "wiki_created": "2026-11-15T12:59:11.943Z"
+  },
+  {
+   "no": 1132,
+   "kind": "main",
+   "title": "【睡前消息1132】拆高尔夫球场 不如收它们的税",
+   "bvid": "BV1Kqsr6xEep",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1132",
+   "wiki_created": "2026-12-04T09:10:57.251Z"
+  },
+  {
+   "no": 1133,
+   "kind": "main",
+   "title": "【睡前消息1133】东林寺不收门票 十几箱金银传给儿子",
+   "bvid": "BV1vBypzDE63",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1133",
+   "wiki_created": "2026-12-04T09:08:57.139Z"
+  },
+  {
+   "no": 1134,
+   "kind": "main",
+   "title": "【睡前消息1134】零元面馆 珠海华发 都是2026年的中国",
+   "bvid": "BV1Z6yLzKESp",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1134",
+   "wiki_created": "2026-12-04T09:11:45.508Z"
+  },
+  {
+   "no": 1135,
+   "kind": "main",
+   "title": "【睡前消息1135】每年300亿美元 日本动漫做对了什么",
+   "bvid": "BV11syfzKELD",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1135",
+   "wiki_created": "2026-12-04T09:12:52.632Z"
+  },
+  {
+   "no": 1136,
+   "kind": "main",
+   "title": "【睡前消息1136】文艺无产阶级搞斗争  资深技术官僚加工资",
+   "bvid": "BV1wB1xzGEQH",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1136",
+   "wiki_created": "2026-12-04T09:13:42.508Z"
+  },
+  {
+   "no": 1137,
+   "kind": "main",
+   "title": "【睡前消息1137】电池配维C  国产AI审“鸟屎论文”",
+   "bvid": "BV1eS1yz2Eut",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1137",
+   "wiki_created": "2026-12-04T09:14:31.942Z"
+  },
+  {
+   "no": 1138,
+   "kind": "main",
+   "title": "【睡前消息1138】美帝国撤退  1岁婴儿硬扛埃博拉",
+   "bvid": "BV1iW1ez9EX8",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1138",
+   "wiki_created": "2026-12-04T09:15:06.143Z"
+  },
+  {
+   "no": 1139,
+   "kind": "main",
+   "title": "【睡前消息1139】国民党选举惨败 怪不了别人",
+   "bvid": "BV1cGksz8EyY",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1139",
+   "wiki_created": "2026-12-04T13:45:24.209Z"
   },
   {
    "no": 201,
@@ -10693,6 +10789,16 @@
    "no": 1127,
    "title": "【睡前消息1127】此期直接跳过",
    "note": null
+  },
+  {
+   "no": 1132,
+   "title": "【睡前消息1132】拆高尔夫球场 不如收它们的税",
+   "note": null
+  },
+  {
+   "no": 1134,
+   "title": "【睡前消息1134】零元面馆 珠海华发 都是2026年的中国",
+   "note": null
   }
  ],
  "notes": [
@@ -10818,6 +10924,12 @@
   "BV1fGTC6zELs": [
    "https://web.archive.org/web/20260705134449/https://www.bilibili.com/video/BV1fGTC6zELs/",
    "https://web.archive.org/web/20260707140930/https://www.bilibili.com/video/BV1fGTC6zELs/?spm_id_from=333.40164.0.0"
+  ],
+  "BV1Kqsr6xEep": [
+   "https://web.archive.org/web/20261117143846/https://www.bilibili.com/video/BV1Kqsr6xEep/"
+  ],
+  "BV1Z6yLzKESp": [
+   "https://web.archive.org/web/20261122112319/https://www.bilibili.com/video/BV1Z6yLzKESp/"
   ]
  },
  "accinfo_history": {
@@ -12044,6 +12156,28 @@
      "state": "gone",
      "title": "视频去哪了呢？_哔哩哔哩_bilibili",
      "url": "https://web.archive.org/web/20260707140930/https://www.bilibili.com/video/BV1fGTC6zELs/?spm_id_from=333.40164.0.0"
+    }
+   ],
+   "done": true
+  },
+  "BV1Kqsr6xEep": {
+   "captures": [
+    {
+     "ts": "20261117143846",
+     "state": "alive",
+     "title": "【睡前消息1132】拆高尔夫球场 不如收它们的税_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20261117143846/https://www.bilibili.com/video/BV1Kqsr6xEep/"
+    }
+   ],
+   "done": true
+  },
+  "BV1Z6yLzKESp": {
+   "captures": [
+    {
+     "ts": "20261122112319",
+     "state": "alive",
+     "title": "【睡前消息1134】零元面馆 珠海华发 都是2026年的中国_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20261122112319/https://www.bilibili.com/video/BV1Z6yLzKESp/"
     }
    ],
    "done": true
