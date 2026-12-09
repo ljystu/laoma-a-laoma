@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "last_check": "2026-12-09T02:24:26+08:00",
+ "last_check": "2026-12-09T19:20:36+08:00",
  "check_interval_hours": 6,
  "account": {
   "mid": 316568752,
-  "name": null,
-  "silence": null,
-  "sign": null,
-  "follower": 2199948
+  "name": "马督工",
+  "silence": 0,
+  "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
+  "follower": 2200643
  },
  "last_upload": {
-  "bvid": "BV1tBCMzhEaL",
-  "date": "2026-12-06",
-  "episode_no": 1140
+  "bvid": "BV1JkCFzdEAb",
+  "date": "2026-12-08",
+  "episode_no": 1141
  },
  "open_event_id": null
 }
