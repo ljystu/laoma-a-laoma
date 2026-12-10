@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "last_check": "2026-12-09T19:20:36+08:00",
+ "last_check": "2026-12-10T10:59:58+08:00",
  "check_interval_hours": 6,
  "account": {
   "mid": 316568752,
-  "name": "马督工",
-  "silence": 0,
-  "sign": "热河省蛮子，刘亦菲粉丝。商务合作微信：MQZ998888",
-  "follower": 2200643
+  "name": null,
+  "silence": null,
+  "sign": null,
+  "follower": 2201063
  },
  "last_upload": {
   "bvid": "BV1JkCFzdEAb",
