@@ -20,7 +20,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -44,7 +44,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -68,7 +68,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -92,7 +92,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -103,11 +103,17 @@
   "end": null,
   "title": "第316期下架",
   "reason": null,
-  "summary": "没有找到在线→消失的存档对，下架时间未知，start 用的是原发布日期。",
+  "summary": "没有找到在线→消失的存档对，下架时间未知，start 用的是原发布日期。 列在社区“下架合集”。",
   "affected_episodes": [
    316
   ],
   "evidence": [
+   {
+    "kind": "community",
+    "url": "https://archive.bedtime.news/banned",
+    "label": "文稿库·下架合集",
+    "date": null
+   },
    {
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1cq4y1D7eV",
@@ -116,7 +122,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -140,7 +146,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -164,7 +170,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -188,7 +194,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -212,7 +218,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -236,7 +242,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -260,7 +266,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -284,7 +290,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -309,7 +315,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -381,7 +387,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -418,7 +424,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -458,7 +464,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -495,7 +501,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -680,7 +686,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -710,7 +716,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -736,11 +742,11 @@
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV13HdBYBEPS",
     "label": "B站 view 接口返回 -404（稿件不存在）",
-    "date": "2026-11-30"
+    "date": "2026-12-11"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -773,11 +779,11 @@
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1Q5EFzmEfi",
     "label": "B站 view 接口返回 -404（稿件不存在）",
-    "date": "2026-11-30"
+    "date": "2026-12-11"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -807,7 +813,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -837,7 +843,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -866,7 +872,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -896,7 +902,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -920,7 +926,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -950,7 +956,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -974,7 +980,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1011,7 +1017,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1048,7 +1054,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1078,7 +1084,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1108,7 +1114,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1138,7 +1144,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1168,7 +1174,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1205,7 +1211,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1280,7 +1286,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1304,7 +1310,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1334,7 +1340,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1364,7 +1370,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  },
  {
@@ -1389,7 +1395,31 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T06:42:13+08:00",
+  "updated_at": "2026-12-11T23:04:36+08:00",
+  "voluntary": false
+ },
+ {
+  "id": "ev-archive-2026-12-11",
+  "type": "takedown",
+  "confidence": "pending",
+  "start": "2026-12-11",
+  "end": "2026-12-11",
+  "title": "文稿库有新记录，待核实",
+  "reason": null,
+  "summary": "下架合集新增第316期",
+  "affected_episodes": [
+   316
+  ],
+  "evidence": [
+   {
+    "kind": "community",
+    "url": "https://github.com/bedtimenews/bedtimenews-archive-contents/compare/07cdea696bd3a220c9ae365f070b6e8eb529d4d7...96feb562e18f42c860a6a1bed1eb3ee28f2a86ea",
+    "label": "文稿库改动 07cdea69…96feb562（0 个文件）",
+    "date": "2026-12-11"
+   }
+  ],
+  "detected_by": "auto",
+  "updated_at": "2026-12-11T23:04:36+08:00",
   "voluntary": false
  }
 ]

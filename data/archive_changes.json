@@ -95,5 +95,21 @@
   "banned_removed": [],
   "notes_added": [],
   "notes_removed": []
+ },
+ {
+  "at": "2026-12-11T15:04:39+00:00",
+  "old": "07cdea696bd3a220c9ae365f070b6e8eb529d4d7",
+  "new": "96feb562e18f42c860a6a1bed1eb3ee28f2a86ea",
+  "files": [],
+  "banned_added": [
+   {
+    "no": 316,
+    "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情",
+    "note": null
+   }
+  ],
+  "banned_removed": [],
+  "notes_added": [],
+  "notes_removed": []
  }
 ]

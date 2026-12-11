@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-10T22:42:19.408840+00:00",
+ "fetched_at": "2026-12-11T15:17:31.257232+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "07cdea696bd3a220c9ae365f070b6e8eb529d4d7",
-  "2026-12-10T12:53:01Z"
+  "96feb562e18f42c860a6a1bed1eb3ee28f2a86ea",
+  "2026-12-11T11:58:16Z"
  ],
  "episodes": [
   {
@@ -10685,6 +10685,11 @@
    "note": null
   },
   {
+   "no": 316,
+   "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情",
+   "note": null
+  },
+  {
    "no": 353,
    "title": "【睡前消息353】28nm光刻机卡住“02专项”，冷静一下也好",
    "note": null
@@ -10954,6 +10959,13 @@
   ],
   "BV1Z6yLzKESp": [
    "https://web.archive.org/web/20261122112319/https://www.bilibili.com/video/BV1Z6yLzKESp/"
+  ],
+  "BV1cq4y1D7eV": [
+   "https://web.archive.org/web/20210910130009/https://www.bilibili.com/video/BV1cq4y1D7eV",
+   "https://web.archive.org/web/20211107132604/https://www.bilibili.com/video/BV1cQ4y1D7eV",
+   "https://web.archive.org/web/20220112184204/https://www.bilibili.com/video/BV1cq4y1D7eV",
+   "https://web.archive.org/web/20220505181515/https://www.bilibili.com/video/BV1CQ4y1d7Ev",
+   "https://web.archive.org/web/20220604145728/https://www.bilibili.com/video/BV1cq4y1D7eV"
   ]
  },
  "accinfo_history": {
@@ -12205,6 +12217,95 @@
     }
    ],
    "done": true
+  },
+  "BV1cq4y1D7eV": {
+   "captures": [
+    {
+     "ts": "20210910130009",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20210910130009/https://www.bilibili.com/video/BV1cq4y1D7eV"
+    },
+    {
+     "ts": "20220719131915",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20220719131915/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.13"
+    },
+    {
+     "ts": "20220719133811",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20220719133811/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.4"
+    },
+    {
+     "ts": "20220725073119",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20220725073119/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.14"
+    },
+    {
+     "ts": "20220729094425",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20220729094425/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.10"
+    },
+    {
+     "ts": "20221101185616",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20221101185616/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.11"
+    },
+    {
+     "ts": "20221101185836",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20221101185836/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.21"
+    },
+    {
+     "ts": "20221101193623",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20221101193623/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.16"
+    },
+    {
+     "ts": "20221207123529",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20221207123529/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.0"
+    },
+    {
+     "ts": "20240910081216",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20240910081216/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.9"
+    },
+    {
+     "ts": "20240910211203",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20240910211203/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.0"
+    },
+    {
+     "ts": "20240913191955",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20240913191955/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.17"
+    },
+    {
+     "ts": "20240914154513",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20240914154513/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.5"
+    },
+    {
+     "ts": "20240926183734",
+     "state": "alive",
+     "title": "【睡前消息316】衡中校长搞“高考移民”，不谈钱果然伤感情_哔哩哔哩_bilibili",
+     "url": "https://web.archive.org/web/20240926183734/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.3"
+    }
+   ],
+   "done": false
   }
  },
  "space_snapshots": [
