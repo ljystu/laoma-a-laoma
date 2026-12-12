@@ -20,7 +20,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -44,7 +44,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -68,7 +68,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -92,7 +92,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -122,7 +122,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -146,7 +146,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -170,7 +170,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -194,7 +194,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -218,7 +218,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -242,7 +242,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -266,7 +266,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -290,7 +290,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -315,7 +315,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -387,7 +387,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -424,7 +424,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -464,7 +464,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -501,7 +501,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -686,7 +686,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -716,7 +716,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -746,7 +746,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -783,7 +783,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -809,11 +809,11 @@
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1zNTuzxEa5",
     "label": "B站 view 接口返回 -404（稿件不存在）",
-    "date": "2026-11-30"
+    "date": "2026-12-12"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -839,11 +839,11 @@
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1rHMtznE2p",
     "label": "B站 view 接口返回 62002（稿件不可见）",
-    "date": "2026-11-30"
+    "date": "2026-12-12"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -869,10 +869,16 @@
     "url": "https://archive.bedtime.news/main/901-1000",
     "label": "睡前消息文稿库目录页提示",
     "date": null
+   },
+   {
+    "kind": "other",
+    "url": "https://space.bilibili.com/316568752/video",
+    "label": "B站投稿间隔 19 天（2025-08-31 → 2025-09-19），超过近期中位间隔 3 倍",
+    "date": "2025-09-19"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -902,7 +908,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -926,7 +932,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -952,11 +958,11 @@
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1AMWEzPEm4",
     "label": "B站 view 接口返回 62002（稿件不可见）",
-    "date": "2026-11-30"
+    "date": "2026-12-12"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -980,7 +986,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1013,11 +1019,11 @@
     "kind": "other",
     "url": "https://api.bilibili.com/x/web-interface/view?bvid=BV1kFbpzXEgV",
     "label": "B站 view 接口返回 -404（稿件不存在）",
-    "date": "2026-11-30"
+    "date": "2026-12-12"
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1054,7 +1060,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1084,7 +1090,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1114,7 +1120,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1144,7 +1150,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1174,7 +1180,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1211,7 +1217,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1286,7 +1292,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1310,7 +1316,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1340,7 +1346,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1370,7 +1376,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1395,7 +1401,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  },
  {
@@ -1419,7 +1425,7 @@
    }
   ],
   "detected_by": "auto",
-  "updated_at": "2026-12-11T23:04:36+08:00",
+  "updated_at": "2026-12-12T17:33:44+08:00",
   "voluntary": false
  }
 ]
