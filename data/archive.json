@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-12T09:37:33.351222+00:00",
+ "fetched_at": "2026-12-13T04:25:21.969147+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "96feb562e18f42c860a6a1bed1eb3ee28f2a86ea",
-  "2026-12-11T11:58:16Z"
+  "25a0465200cdf1a407ba409f955a9b100c02c022",
+  "2026-12-12T11:58:06Z"
  ],
  "episodes": [
   {
@@ -3569,6 +3569,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1141",
    "wiki_created": "2026-12-08T11:42:49.808Z"
+  },
+  {
+   "no": 1142,
+   "kind": "main",
+   "title": "【睡前消息1142】不朽凡人02丨 长护险来了，别错过",
+   "bvid": "BV16UC4ziEPA",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1142",
+   "wiki_created": "2026-12-12T11:40:04.798Z"
   },
   {
    "no": 201,
