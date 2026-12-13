@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-13T04:25:21.969147+00:00",
+ "fetched_at": "2026-12-13T21:34:19.198817+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "25a0465200cdf1a407ba409f955a9b100c02c022",
-  "2026-12-12T11:58:06Z"
+  "848748d13708b8dcecb0e013bcf32871516e1622",
+  "2026-12-13T14:41:41Z"
  ],
  "episodes": [
   {
@@ -3581,6 +3581,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1142",
    "wiki_created": "2026-12-12T11:40:04.798Z"
+  },
+  {
+   "no": 1143,
+   "kind": "main",
+   "title": "【睡前消息1143】媒体的吹牛税 两碗米饭还回去了（原标题：媒体吹牛上税 滑县四中代缴）",
+   "bvid": "BV1oUC1zEEef",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1143",
+   "wiki_created": "2026-12-13T14:01:39.745Z"
   },
   {
    "no": 201,
@@ -10840,6 +10852,11 @@
    "no": 1134,
    "title": "【睡前消息1134】零元面馆 珠海华发 都是2026年的中国",
    "note": null
+  },
+  {
+   "no": 1143,
+   "title": "【睡前消息1143】媒体吹牛上税 滑县四中代缴（B站未过审，微博发布）",
+   "note": "B站未过审，微博发布"
   }
  ],
  "notes": [
@@ -10978,7 +10995,8 @@
    "https://web.archive.org/web/20220112184204/https://www.bilibili.com/video/BV1cq4y1D7eV",
    "https://web.archive.org/web/20220505181515/https://www.bilibili.com/video/BV1CQ4y1d7Ev",
    "https://web.archive.org/web/20220604145728/https://www.bilibili.com/video/BV1cq4y1D7eV"
-  ]
+  ],
+  "BV1oUC1zEEef": []
  },
  "accinfo_history": {
   "20221213134333": {
@@ -12419,6 +12437,10 @@
      "url": "https://web.archive.org/web/20240926183734/https://www.bilibili.com/video/BV1cq4y1D7eV/?spm_id_from=333.788.recommend_more_video.3"
     }
    ],
+   "done": true
+  },
+  "BV1oUC1zEEef": {
+   "captures": [],
    "done": true
   }
  },
