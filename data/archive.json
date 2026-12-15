@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-14T14:03:18.598881+00:00",
+ "fetched_at": "2026-12-15T13:55:41.290479+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "848748d13708b8dcecb0e013bcf32871516e1622",
-  "2026-12-13T14:41:41Z"
+  "4f4246978d2f32eab2e2d8ff079215239abb05f3",
+  "2026-12-15T13:15:37Z"
  ],
  "episodes": [
   {
@@ -3593,6 +3593,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1143",
    "wiki_created": "2026-12-13T14:01:39.745Z"
+  },
+  {
+   "no": 1144,
+   "kind": "main",
+   "title": "【睡前消息1144】捏土耳其软柿子 听印尼总统八卦",
+   "bvid": "BV1drUKzEE8h",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1144",
+   "wiki_created": "2026-12-15T13:15:27.823Z"
   },
   {
    "no": 201,
