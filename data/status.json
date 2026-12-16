@@ -1,18 +1,18 @@
 {
  "schema": 1,
- "last_check": "2026-12-16T16:33:11+08:00",
+ "last_check": "2026-12-17T05:03:28+08:00",
  "check_interval_hours": 6,
  "account": {
   "mid": 316568752,
   "name": null,
   "silence": null,
   "sign": null,
-  "follower": 2202881
+  "follower": 2202968
  },
  "last_upload": {
-  "bvid": "BV1oUC1zEEef",
-  "date": "2026-12-13",
-  "episode_no": 1143
+  "bvid": "BV1drUKzEE8h",
+  "date": "2026-12-15",
+  "episode_no": 1144
  },
  "open_event_id": null
 }
