@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-18T12:44:15.761253+00:00",
+ "fetched_at": "2026-12-18T21:58:45.119651+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "4f4246978d2f32eab2e2d8ff079215239abb05f3",
-  "2026-12-15T13:15:37Z"
+  "d485688b70fefa45c341e5bf94e98a887f34ad0c",
+  "2026-12-18T13:31:56Z"
  ],
  "episodes": [
   {
@@ -3605,6 +3605,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1144",
    "wiki_created": "2026-12-15T13:15:27.823Z"
+  },
+  {
+   "no": 1145,
+   "kind": "main",
+   "title": "【睡前消息1145】消费税小改革 白俄罗斯大问题",
+   "bvid": "BV1MNUezmEbA",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1145",
+   "wiki_created": "2026-12-18T13:31:51.058Z"
   },
   {
    "no": 201,
