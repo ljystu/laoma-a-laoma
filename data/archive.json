@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-21T05:40:30.605342+00:00",
+ "fetched_at": "2026-12-21T15:18:39.083139+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "a012c51783b4dfd4a8ea76ddb9aa251d21f500e3",
-  "2026-12-19T12:18:28Z"
+  "b1957346a890740194461ea0317ef9dd02614bc7",
+  "2026-12-21T12:33:03Z"
  ],
  "episodes": [
   {
@@ -3617,6 +3617,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1145",
    "wiki_created": "2026-12-18T13:31:51.058Z"
+  },
+  {
+   "no": 1146,
+   "kind": "main",
+   "title": "【睡前消息1146】沈阳缺人扫雪 电力考编泄题",
+   "bvid": "BV1KwSwzWEcK",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1146",
+   "wiki_created": "2026-12-21T12:06:52.339Z"
   },
   {
    "no": 201,
