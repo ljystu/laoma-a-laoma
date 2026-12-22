@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-22T00:34:37.783414+00:00",
+ "fetched_at": "2026-12-22T13:59:35.204227+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "b1957346a890740194461ea0317ef9dd02614bc7",
-  "2026-12-21T12:33:03Z"
+  "5a245bcd1713125af7eda672a06bd9d7e262a789",
+  "2026-12-22T13:27:16Z"
  ],
  "episodes": [
   {
@@ -3629,6 +3629,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1146",
    "wiki_created": "2026-12-21T12:06:52.339Z"
+  },
+  {
+   "no": 1147,
+   "kind": "main",
+   "title": "【睡前消息1147】不用逼你认错  只要让我发财",
+   "bvid": "BV12TUCzTEcf",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1147",
+   "wiki_created": "2026-12-22T11:47:24.775Z"
   },
   {
    "no": 201,
@@ -10888,6 +10900,11 @@
    "no": 1134,
    "title": "【睡前消息1134】零元面馆 珠海华发 都是2026年的中国",
    "note": null
+  },
+  {
+   "no": 1143,
+   "title": "【睡前消息1143】媒体的吹牛税 两碗米饭还回去了（原标题：媒体吹牛上税 滑县四中代缴）",
+   "note": "原标题：媒体吹牛上税 滑县四中代缴"
   },
   {
    "no": 1143,
