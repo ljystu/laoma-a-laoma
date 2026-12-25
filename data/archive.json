@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-25T05:59:10.085941+00:00",
+ "fetched_at": "2026-12-25T13:45:56.325361+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "8282680055adbf4258bafdf434ac14f1818e99e4",
-  "2026-12-23T12:34:39Z"
+  "5b70b3c5bdc0d1dc8d19f057519cf4dd126dbe57",
+  "2026-12-25T13:04:01Z"
  ],
  "episodes": [
   {
@@ -3641,6 +3641,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1147",
    "wiki_created": "2026-12-22T11:47:24.775Z"
+  },
+  {
+   "no": 1148,
+   "kind": "main",
+   "title": "【睡前消息1148】定做一个斯大林 解释俄乌战争",
+   "bvid": "BV1JUSuzNEqP",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1148",
+   "wiki_created": "2026-12-25T13:03:55.821Z"
   },
   {
    "no": 201,
