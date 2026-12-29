@@ -1,9 +1,9 @@
 {
- "fetched_at": "2026-12-29T07:06:02.893952+00:00",
+ "fetched_at": "2026-12-29T19:57:37.936184+00:00",
  "repo": "https://github.com/bedtimenews/bedtimenews-archive-contents",
  "commit": [
-  "43085cecedd08d6a9f10e93cdd1f355ca1e8c3fe",
-  "2026-12-28T11:35:42Z"
+  "9e70b5b0e067bc072e5bbd81b9c186d72ab842c3",
+  "2026-12-29T13:08:13Z"
  ],
  "episodes": [
   {
@@ -3665,6 +3665,18 @@
    "spoken_wd": null,
    "url": "https://archive.bedtime.news/main/1101-1200/1149",
    "wiki_created": "2026-12-27T13:18:15.951Z"
+  },
+  {
+   "no": 1150,
+   "kind": "main",
+   "title": "【睡前消息1150】2026年终回顾（二）",
+   "bvid": "BV1LS2EzyEKS",
+   "youtube_id": null,
+   "xigua_id": null,
+   "spoken_date": null,
+   "spoken_wd": null,
+   "url": "https://archive.bedtime.news/main/1101-1200/1150",
+   "wiki_created": "2026-12-29T13:08:08.215Z"
   },
   {
    "no": 201,
